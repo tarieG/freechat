@@ -1,4 +1,4 @@
-import { useState, useEffect, useRef, useCallback } from "react";
+import { useState, useEffect, useRef } from "react";
 
 // ═══════════════════════════════════════════════════════════
 //  🔧 SUPABASE CONFIG — paste your values from:
@@ -544,6 +544,7 @@ function ChatScreen({ user, onLeave }) {
     }
   }
 
+  // eslint-disable-next-line react-hooks/exhaustive-deps
   useEffect(() => () => clearTyping(), []);
 
   // ── Group messages with date dividers ──
